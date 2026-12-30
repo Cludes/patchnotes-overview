@@ -47,3 +47,7 @@ Blizzard developer notes for the first Patch 12.1 PTR build, via Wowhead:
 https://www.wowhead.com/news/class-changes-for-first-patch-12-1-ptr-build-dps-cooldowns-nerfed-381912
 
 Captured 2026-06-20. PTR data is subject to change.
+
+## Licence
+
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may read the code and run it privately for yourself, but you may not copy, re-host, rebrand or reuse any part of it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
